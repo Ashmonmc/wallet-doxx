@@ -45,9 +45,4 @@ address,twitter,source,other_profiles
 0xabc...,,,"farcaster:someuser"
 ```
 
-## Benchmarks
 
-Tested on 500 Ostium Protocol trader wallets:
-- **33/500** Twitter handles found (6.6%)
-- **341/500** had some on-chain identity (ENS, Farcaster, Lens)
-- Sources: web3.bio (26), neynar (5), ens (2)
